@@ -10,53 +10,44 @@ export default function Layout() {
     <StyleProvider buttonVariant="default" siteBackground="none" heroBackground="none">
       <SiteBackgroundSlot />
       <NavbarDropdown
-                logo="Webild"
+                logo="CMO Local"
                 navItems={[
-                  { name: "Services", href: "#services" },
-                  { name: "Work", href: "#work" },
-                  { name: "Team", href: "#team" },
-                  { name: "Contact", href: "#contact" },
+                  { name: "Tjenester", href: "#services" },
+                  { name: "Garanti & Pris", href: "#promise" },
+                  { name: "FAQ", href: "#faq" },
+                  { name: "Kontakt", href: "#contact" },
                 ]}
-                ctaButton={{ text: "Start Project", href: "#contact" }}
+                ctaButton={{ text: "Rangere Topp 3", href: "#contact" }}
               />
       <main className="flex-grow">
         <Outlet />
       </main>
       <FooterSimpleReveal
-                brand="Webild"
+                brand="CMO Local"
                 columns={[
                   {
-                    title: "Company",
+                    title: "Navigasjon",
                     items: [
-                      { label: "About", href: "#" },
-                      { label: "Services", href: "#services" },
-                      { label: "Work", href: "#work" },
-                      { label: "Contact", href: "#contact" },
+                      { label: "Tjenester", href: "#services" },
+                      { label: "Garanti & Pris", href: "#promise" },
+                      { label: "FAQ", href: "#faq" },
+                      { label: "Kontakt", href: "#contact" },
                     ],
                   },
                   {
-                    title: "Services",
+                    title: "Tjenester",
                     items: [
-                      { label: "Web Development", href: "#" },
-                      { label: "SEO", href: "#" },
-                      { label: "Branding", href: "#" },
-                      { label: "UI/UX Design", href: "#" },
-                    ],
-                  },
-                  {
-                    title: "Connect",
-                    items: [
-                      { label: "Twitter", href: "#" },
-                      { label: "LinkedIn", href: "#" },
-                      { label: "Instagram", href: "#" },
-                      { label: "Dribbble", href: "#" },
+                      { label: "Google SEO (Topp 3)", href: "#services" },
+                      { label: "Nettsidedesign", href: "#services" },
+                      { label: "Meta-annonser", href: "#services" },
+                      { label: "Organisk innhold", href: "#services" },
                     ],
                   },
                 ]}
-                copyright="© 2026 Webild. All rights reserved."
+                copyright="© 2026 CMO Local. Alle rettigheter reservert."
                 links={[
-                  { label: "Privacy Policy", href: "#" },
-                  { label: "Terms of Service", href: "#" },
+                  { label: "Personvern", href: "#" },
+                  { label: "Vilkår", href: "#" },
                 ]}
               />
     </StyleProvider>
