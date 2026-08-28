@@ -4,7 +4,6 @@ import HeroSplitVerticalMarqueeTall from "@/components/sections/hero/HeroSplitVe
 import FeaturesBento from "@/components/sections/features/FeaturesBento";
 import FeaturesMediaCarousel from "@/components/sections/features/FeaturesMediaCarousel";
 import FeaturesBorderGlow from "@/components/sections/features/FeaturesBorderGlow";
-import TestimonialTrustCard from "@/components/sections/testimonial/TestimonialTrustCard";
 import MetricsFeatureCards from "@/components/sections/metrics/MetricsFeatureCards";
 import TeamStackedCards from "@/components/sections/team/TeamStackedCards";
 import FaqSimple from "@/components/sections/faq/FaqSimple";
@@ -135,22 +134,6 @@ export default function HomePage() {
           />
         </div>
 
-        <div id="testimonials" data-section="testimonials">
-          <TestimonialTrustCard
-            textAnimation="fade-blur"
-            quote="Webild completely transformed our online presence. The team delivered a stunning website that exceeded our expectations and doubled our conversion rate."
-            rating={5}
-            author="— Maria Santos, CEO at Luxuria Travel"
-            avatars={[
-              { name: "Maria Santos", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-1.webp" },
-              { name: "James Chen", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-2.webp" },
-              { name: "Sofia Reyes", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/team-3.webp" },
-              { name: "David Kim", imageSrc: "https://randomuser.me/api/portraits/men/32.jpg" },
-              { name: "Emma Wilson", imageSrc: "https://randomuser.me/api/portraits/women/44.jpg" },
-              { name: "Alex Thompson", imageSrc: "https://randomuser.me/api/portraits/men/67.jpg" },
-            ]}
-          />
-        </div>
 
         <div id="metrics" data-section="metrics">
           <MetricsFeatureCards
